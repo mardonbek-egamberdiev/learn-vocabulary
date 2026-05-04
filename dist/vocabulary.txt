@@ -1,0 +1,395 @@
+EN: accept
+UZ: qabul qilmoq
+EX: She will accept the invitation.
+
+EN: add
+UZ: qo‘shmoq
+EX: Please add some sugar to the tea.
+
+EN: agree
+UZ: rozi bo‘lmoq
+EX: I agree with your idea.
+
+EN: answer
+UZ: javob bermoq
+EX: He answered the question.
+
+EN: arrive
+UZ: yetib kelmoq
+EX: They arrive at 8 o’clock.
+
+EN: ask
+UZ: so‘ramoq
+EX: I want to ask a question.
+
+EN: begin
+UZ: boshlamoq
+EX: The lesson begins now.
+
+EN: believe
+UZ: ishonmoq
+EX: I believe in you.
+
+EN: borrow
+UZ: qarzga olmoq
+EX: Can I borrow your pen?
+
+EN: bring
+UZ: olib kelmoq
+EX: Please bring your book.
+
+EN: build
+UZ: qurmoq
+EX: They build a new house.
+
+EN: buy
+UZ: sotib olmoq
+EX: I want to buy a car.
+
+EN: call
+UZ: qo‘ng‘iroq qilmoq
+EX: I will call you later.
+
+EN: carry
+UZ: ko‘tarmoq
+EX: He carries a heavy bag.
+
+EN: change
+UZ: o‘zgartirmoq
+EX: I want to change my plan.
+
+EN: clean
+UZ: tozalamoq
+EX: She cleans the room.
+
+EN: close
+UZ: yopmoq
+EX: Please close the door.
+
+EN: come
+UZ: kelmoq
+EX: Come here, please.
+
+EN: cook
+UZ: ovqat pishirmoq
+EX: My mother cooks dinner.
+
+EN: copy
+UZ: nusxa olmoq
+EX: Copy this text.
+
+EN: cut
+UZ: kesmoq
+EX: He cuts the paper.
+
+EN: dance
+UZ: raqsga tushmoq
+EX: They dance at the party.
+
+EN: decide
+UZ: qaror qilmoq
+EX: I decide to study more.
+
+EN: deliver
+UZ: yetkazib bermoq
+EX: They deliver food.
+
+EN: describe
+UZ: tasvirlamoq
+EX: Describe your friend.
+
+EN: develop
+UZ: rivojlantirmoq
+EX: He develops new skills.
+
+EN: die
+UZ: o‘lmoq
+EX: Plants die without water.
+
+EN: discover
+UZ: kashf qilmoq
+EX: They discover new places.
+
+EN: draw
+UZ: chizmoq
+EX: She draws a picture.
+
+EN: drink
+UZ: ichmoq
+EX: I drink water every day.
+
+EN: drive
+UZ: haydamoq
+EX: He drives a car.
+
+EN: eat
+UZ: yemoq
+EX: We eat lunch together.
+
+EN: enjoy
+UZ: zavqlanmoq
+EX: I enjoy this music.
+
+EN: enter
+UZ: kirmoq
+EX: Enter the room.
+
+EN: explain
+UZ: tushuntirmoq
+EX: The teacher explains the lesson.
+
+EN: fall
+UZ: yiqilmoq
+EX: He falls down.
+
+EN: feel
+UZ: his qilmoq
+EX: I feel happy today.
+
+EN: find
+UZ: topmoq
+EX: I find my keys.
+
+EN: finish
+UZ: tugatmoq
+EX: She finishes her work.
+
+EN: follow
+UZ: ergashmoq
+EX: Follow me.
+
+EN: forget
+UZ: unutmoq
+EX: I forget his name.
+
+EN: get
+UZ: olmoq
+EX: I get a gift.
+
+EN: give
+UZ: bermoq
+EX: I give you a book.
+
+EN: go
+UZ: bormoq
+EX: We go to school.
+
+EN: grow
+UZ: o‘smoq
+EX: Plants grow fast.
+
+EN: happen
+UZ: sodir bo‘lmoq
+EX: What happened here?
+
+EN: hear
+UZ: eshitmoq
+EX: I hear a noise.
+
+EN: help
+UZ: yordam bermoq
+EX: Help me please.
+
+EN: hold
+UZ: ushlamoq
+EX: Hold my hand.
+
+EN: hope
+UZ: umid qilmoq
+EX: I hope for the best.
+
+EN: improve
+UZ: yaxshilamoq
+EX: I improve my English.
+
+EN: join
+UZ: qo‘shilmoq
+EX: Join our team.
+
+EN: jump
+UZ: sakramoq
+EX: The boy jumps high.
+
+EN: keep
+UZ: saqlamoq
+EX: Keep this secret.
+
+EN: know
+UZ: bilmoq
+EX: I know the answer.
+
+EN: learn
+UZ: o‘rganmoq
+EX: I learn English.
+
+EN: leave
+UZ: tark etmoq
+EX: He leaves the house.
+
+EN: listen
+UZ: tinglamoq
+EX: Listen carefully.
+
+EN: look
+UZ: qaramoq
+EX: Look at me.
+
+EN: lose
+UZ: yo‘qotmoq
+EX: I lose my phone.
+
+EN: make
+UZ: qilmoq / yasamoq
+EX: I make a cake.
+
+EN: meet
+UZ: uchrashmoq
+EX: We meet friends.
+
+EN: move
+UZ: harakatlanmoq
+EX: Move forward.
+
+EN: need
+UZ: kerak bo‘lmoq
+EX: I need help.
+
+EN: open
+UZ: ochmoq
+EX: Open the window.
+
+EN: order
+UZ: buyurtma bermoq
+EX: I order food.
+
+EN: pay
+UZ: to‘lamoq
+EX: I pay the bill.
+
+EN: play
+UZ: o‘ynamoq
+EX: Children play outside.
+
+EN: read
+UZ: o‘qimoq
+EX: I read a book.
+
+EN: remember
+UZ: eslamoq
+EX: I remember you.
+
+EN: run
+UZ: yugurmoq
+EX: He runs fast.
+
+EN: say
+UZ: aytmoq
+EX: She says hello.
+
+EN: see
+UZ: ko‘rmoq
+EX: I see a bird.
+
+EN: sell
+UZ: sotmoq
+EX: They sell fruits.
+
+EN: send
+UZ: yubormoq
+EX: I send a message.
+
+EN: show
+UZ: ko‘rsatmoq
+EX: Show me your work.
+
+EN: sit
+UZ: o‘tirmoq
+EX: Sit here.
+
+EN: sleep
+UZ: uxlamoq
+EX: I sleep at night.
+
+EN: speak
+UZ: gapirmoq
+EX: Speak slowly.
+
+EN: spend
+UZ: sarflamoq
+EX: I spend money.
+
+EN: start
+UZ: boshlamoq
+EX: Start the game.
+
+EN: stay
+UZ: qolmoq
+EX: Stay here.
+
+EN: stop
+UZ: to‘xtamoq
+EX: Stop the car.
+
+EN: study
+UZ: o‘qimoq
+EX: I study math.
+
+EN: take
+UZ: olmoq
+EX: Take this pen.
+
+EN: talk
+UZ: gaplashmoq
+EX: We talk a lot.
+
+EN: teach
+UZ: o‘qitmoq
+EX: She teaches English.
+
+EN: tell
+UZ: aytib bermoq
+EX: Tell me the truth.
+
+EN: think
+UZ: o‘ylamoq
+EX: I think about it.
+
+EN: try
+UZ: urinmoq
+EX: Try again.
+
+EN: understand
+UZ: tushunmoq
+EX: I understand you.
+
+EN: use
+UZ: foydalanmoq
+EX: Use this tool.
+
+EN: wait
+UZ: kutmoq
+EX: Wait for me.
+
+EN: walk
+UZ: yurmoq
+EX: We walk in the park.
+
+EN: want
+UZ: xohlamoq
+EX: I want tea.
+
+EN: watch
+UZ: tomosha qilmoq
+EX: I watch TV.
+
+EN: win
+UZ: yutmoq
+EX: We win the game.
+
+EN: work
+UZ: ishlamoq
+EX: I work every day.
+
+EN: write
+UZ: yozmoq
+EX: Write your name..)

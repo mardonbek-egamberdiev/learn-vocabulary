@@ -1,0 +1,700 @@
+{
+  "xp": 126,
+  "level": 1,
+  "srs": {
+    "accept": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:42.522131"
+    },
+    "add": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "agree": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:26.295203"
+    },
+    "answer": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:29.006449"
+    },
+    "arrive": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "ask": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "begin": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "believe": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:34.033362"
+    },
+    "borrow": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "bring": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:37.576783"
+    },
+    "build": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "buy": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:42:47.733395"
+    },
+    "call": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "carry": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "change": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "clean": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "close": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "come": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "cook": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "copy": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "cut": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "dance": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "decide": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "deliver": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "describe": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "develop": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "die": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "discover": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "draw": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "drink": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "drive": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "eat": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "enjoy": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "enter": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "explain": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "fall": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "feel": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "find": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "finish": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "follow": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "forget": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "get": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "give": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "go": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "grow": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "happen": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "hear": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "help": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "hold": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "hope": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "improve": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "join": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "jump": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "keep": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "know": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "learn": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "leave": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "listen": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "look": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "lose": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "make": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "meet": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "move": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "need": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "open": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "order": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "pay": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "play": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "read": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:43:03.096145"
+    },
+    "remember": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "run": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "say": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "see": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "sell": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "send": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "show": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "sit": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "sleep": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "speak": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "spend": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "start": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "stay": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "stop": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "study": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "take": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "talk": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "teach": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "tell": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "think": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "try": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "understand": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "use": {
+      "correct": 1,
+      "wrong": 0,
+      "interval": 2,
+      "ease": 2.6,
+      "next_review": "2026-04-04T14:43:05.856255"
+    },
+    "wait": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "walk": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "want": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "watch": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "win": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "work": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    },
+    "write": {
+      "correct": 0,
+      "wrong": 0,
+      "interval": 1,
+      "ease": 2.5,
+      "next_review": "2026-03-30T11:53:41.260595"
+    }
+  },
+  "saved_at": "2026-04-04T12:43:09.881823"
+}

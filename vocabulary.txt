@@ -1,0 +1,399 @@
+EN: abandon
+UZ: tark etmoq
+EX: He decided to abandon his old habits.
+
+EN: acquire
+UZ: egallash
+EX: She worked hard to acquire new skills.
+
+EN: advantage
+UZ: afzallik
+EX: Speaking two languages is a great advantage.
+
+EN: ancient
+UZ: qadimiy
+EX: They visited an ancient temple in Rome.
+
+EN: anxious
+UZ: xavotirli
+EX: He felt anxious before the exam.
+
+EN: approach
+UZ: yondashuv
+EX: We need a new approach to solve this problem.
+
+EN: argument
+UZ: bahslashmoq
+EX: They had a long argument about politics.
+
+EN: attempt
+UZ: urinish
+EX: She made another attempt to climb the mountain.
+
+EN: attitude
+UZ: munosabat
+EX: A positive attitude helps in difficult times.
+
+EN: authority
+UZ: hokimiyat
+EX: The teacher has authority in the classroom.
+
+EN: benefit
+UZ: foyda
+EX: Regular exercise has many health benefits.
+
+EN: border
+UZ: chegara
+EX: We crossed the border at midnight.
+
+EN: breathe
+UZ: nafas olmoq
+EX: Take a deep breath and relax.
+
+EN: calculate
+UZ: hisoblash
+EX: He calculated the total cost quickly.
+
+EN: capable
+UZ: qodir
+EX: She is capable of doing anything she sets her mind to.
+
+EN: capture
+UZ: qo'lga olish
+EX: The photographer managed to capture the sunset.
+
+EN: celebrate
+UZ: nishonlamoq
+EX: They celebrated their victory with a party.
+
+EN: challenge
+UZ: qiyinchilik
+EX: Learning a new language is a great challenge.
+
+EN: collapse
+UZ: qulab tushmoq
+EX: The old bridge finally collapsed.
+
+EN: combine
+UZ: birlashtirish
+EX: Combine the flour and water to make dough.
+
+EN: communicate
+UZ: muloqot qilish
+EX: It is important to communicate clearly.
+
+EN: compare
+UZ: taqqoslash
+EX: Compare these two products before buying.
+
+EN: complete
+UZ: yakunlash
+EX: He completed the project on time.
+
+EN: complex
+UZ: murakkab
+EX: The instructions were very complex.
+
+EN: concern
+UZ: tashvish
+EX: There is growing concern about climate change.
+
+EN: condition
+UZ: holat
+EX: The patient is in stable condition.
+
+EN: confirm
+UZ: tasdiqlash
+EX: Please confirm your reservation by email.
+
+EN: consider
+UZ: o'ylamoq
+EX: You should consider all options carefully.
+
+EN: contain
+UZ: o'z ichiga olish
+EX: This box contains fragile items.
+
+EN: contribute
+UZ: hissa qo'shmoq
+EX: Everyone can contribute to the community.
+
+EN: convince
+UZ: ishontirmoq
+EX: He convinced his parents to let him travel.
+
+EN: courage
+UZ: jasurlik
+EX: It takes courage to speak the truth.
+
+EN: create
+UZ: yaratmoq
+EX: She loves to create new paintings.
+
+EN: crisis
+UZ: inqiroz
+EX: The country faced a serious economic crisis.
+
+EN: curiosity
+UZ: qiziquvchanlik
+EX: Curiosity is the key to learning.
+
+EN: damage
+UZ: zarar
+EX: The storm caused significant damage.
+
+EN: dangerous
+UZ: xavfli
+EX: Driving fast in the rain is dangerous.
+
+EN: decision
+UZ: qaror
+EX: She made an important decision yesterday.
+
+EN: decrease
+UZ: kamayish
+EX: Sales decreased in the last quarter.
+
+EN: depend
+UZ: bog'liq bo'lmoq
+EX: Success depends on hard work.
+
+EN: describe
+UZ: tavsiflash
+EX: Can you describe what happened?
+
+EN: develop
+UZ: rivojlantirish
+EX: We need to develop better habits.
+
+EN: discover
+UZ: kashf etmoq
+EX: Scientists discovered a new planet.
+
+EN: distinct
+UZ: aniq
+EX: Each region has its own distinct culture.
+
+EN: disturb
+UZ: bezovta qilish
+EX: Please do not disturb the sleeping baby.
+
+EN: diverse
+UZ: xilma-xil
+EX: The city has a diverse population.
+
+EN: economy
+UZ: iqtisodiyot
+EX: The country's economy is growing rapidly.
+
+EN: education
+UZ: ta'lim
+EX: Education is the foundation of success.
+
+EN: efficient
+UZ: samarali
+EX: This new machine is very efficient.
+
+EN: emerge
+UZ: paydo bo'lmoq
+EX: New ideas emerge from open discussion.
+
+EN: emphasize
+UZ: ta'kidlash
+EX: The teacher emphasized the importance of reading.
+
+EN: encourage
+UZ: rag'batlantirmoq
+EX: Parents should encourage their children.
+
+EN: environment
+UZ: atrof-muhit
+EX: We must protect our environment.
+
+EN: evaluate
+UZ: baholash
+EX: The manager will evaluate your performance.
+
+EN: evidence
+UZ: dalil
+EX: There is strong evidence of climate change.
+
+EN: examine
+UZ: tekshirmoq
+EX: The doctor will examine you now.
+
+EN: expand
+UZ: kengaytirmoq
+EX: The company plans to expand next year.
+
+EN: experience
+UZ: tajriba
+EX: Travel gives you great experience.
+
+EN: explore
+UZ: o'rganish
+EX: Children love to explore new places.
+
+EN: express
+UZ: ifodalash
+EX: He found it hard to express his feelings.
+
+EN: extreme
+UZ: haddan tashqari
+EX: The weather was extreme last winter.
+
+EN: flexible
+UZ: moslashuvchan
+EX: A flexible schedule is very helpful.
+
+EN: focus
+UZ: e'tibor qaratish
+EX: You need to focus on your studies.
+
+EN: forgive
+UZ: kechirmoq
+EX: It is hard but important to forgive others.
+
+EN: fortune
+UZ: boylik
+EX: He made a fortune in business.
+
+EN: freedom
+UZ: erkinlik
+EX: Freedom of speech is a basic right.
+
+EN: genuine
+UZ: haqiqiy
+EX: Her smile was completely genuine.
+
+EN: grateful
+UZ: minnatdor
+EX: I am grateful for all your help.
+
+EN: guarantee
+UZ: kafolat
+EX: The store offers a one-year guarantee.
+
+EN: guideline
+UZ: ko'rsatma
+EX: Follow the safety guidelines carefully.
+
+EN: harmony
+UZ: uyg'unlik
+EX: They lived in perfect harmony.
+
+EN: identify
+UZ: aniqlash
+EX: Can you identify the problem?
+
+EN: ignore
+UZ: e'tiborsiz qoldirish
+EX: He tried to ignore the noise.
+
+EN: imagine
+UZ: tasavvur qilmoq
+EX: Imagine a world without pollution.
+
+EN: improve
+UZ: yaxshilash
+EX: She worked hard to improve her English.
+
+EN: include
+UZ: kiritish
+EX: Please include your name on the form.
+
+EN: increase
+UZ: oshirish
+EX: The company wants to increase its profits.
+
+EN: independent
+UZ: mustaqil
+EX: She became more independent after university.
+
+EN: indicate
+UZ: ko'rsatmoq
+EX: The data indicates a positive trend.
+
+EN: influence
+UZ: ta'sir
+EX: Music has a strong influence on mood.
+
+EN: inspire
+UZ: ilhomlantirmoq
+EX: Great leaders inspire their followers.
+
+EN: interpret
+UZ: talqin qilmoq
+EX: How do you interpret this poem?
+
+EN: investigate
+UZ: tekshirish
+EX: The police will investigate the incident.
+
+EN: involve
+UZ: jalb etmoq
+EX: The project will involve all departments.
+
+EN: journey
+UZ: safar
+EX: Life is a beautiful journey.
+
+EN: justice
+UZ: adolat
+EX: Everyone deserves justice.
+
+EN: knowledge
+UZ: bilim
+EX: Knowledge is power.
+
+EN: maintain
+UZ: saqlamoq
+EX: It is important to maintain good health.
+
+EN: manage
+UZ: boshqarish
+EX: She manages a team of ten people.
+
+EN: mention
+UZ: eslatmoq
+EX: He mentioned your name in the meeting.
+
+EN: method
+UZ: usul
+EX: What method did you use to solve this?
+
+EN: motivate
+UZ: rag'batlantirmoq
+EX: A good teacher motivates students.
+
+EN: necessary
+UZ: zarur
+EX: Is it necessary to bring a passport?
+
+EN: negotiate
+UZ: muzokara qilish
+EX: They negotiated a new contract.
+
+EN: observe
+UZ: kuzatmoq
+EX: Observe the changes carefully.
+
+EN: obtain
+UZ: olmoq
+EX: She obtained her degree last year.
+
+EN: overcome
+UZ: engib o'tmoq
+EX: He worked hard to overcome his fear.
+
+EN: patient
+UZ: sabr-toqatli
+EX: You need to be patient to learn a language.
+
+EN: perceive
+UZ: idrok etmoq
+EX: People perceive the world differently.
+
+EN: persist
+UZ: qat'iyatli bo'lmoq
+EX: If you persist, you will succeed.
